@@ -1,0 +1,5 @@
+metric,value
+total_transactions,1020.0
+matched,870.0
+match_rate_pct,85.3
+total_value_at_risk,12849.63

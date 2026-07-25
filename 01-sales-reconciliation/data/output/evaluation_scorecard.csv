@@ -1,0 +1,5 @@
+break_type,injected,detected,recall_pct,correctly_labeled,label_accuracy_pct
+AMOUNT,50,50,100.0,50,100.0
+DUPLICATE,20,20,100.0,20,100.0
+MISSING,30,30,100.0,30,100.0
+TIMING,50,50,100.0,50,100.0
